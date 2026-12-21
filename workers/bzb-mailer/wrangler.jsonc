@@ -1,0 +1,12 @@
+// The mail Worker behind the website's forms. Deployed on its own (it is not part of the Pages build).
+// Replace INBOX with the verified inbox that should receive enquiries, in both places, before deploying.
+{
+  "name": "bzb-mailer",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_email": [{ "name": "EMAIL", "destination_address": "INBOX" }],
+  "vars": { "LEAD_FROM": "website@buyzebrablinds.in", "LEAD_TO": "INBOX" },
+  "observability": { "enabled": true, "head_sampling_rate": 1 }
+}

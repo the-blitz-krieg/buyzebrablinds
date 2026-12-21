@@ -1,0 +1,72 @@
+{
+  "_note": "Site-wide settings for the homepage build. Empty values are placeholders until the owner confirms them; the build prints every one still empty.",
+  "url": "https://buyzebrablinds.in",
+  "name": "Buy Zebra Blinds",
+  "brand_line": "Master the light. Set the mood.",
+  "gtm_id": "GTM-WL2C6HM5",
+  "email": "hello@buyzebrablinds.in",
+  "phone_display": "",
+  "phone_e164": "",
+  "whatsapp_e164": "",
+  "hours": "",
+  "hq_locality": "Kochi",
+  "hq_region": "Kerala",
+  "hq_region_code": "IN-KL",
+  "hq_lat": 9.9399,
+  "hq_lon": 76.2602,
+  "same_as": [],
+  "languages": [
+    {
+      "code": "en",
+      "hreflang": "en-IN",
+      "label": "English",
+      "native": "English",
+      "path": "/"
+    },
+    {
+      "code": "ml",
+      "hreflang": "ml-IN",
+      "label": "Malayalam",
+      "native": "മലയാളം",
+      "path": "/ml/"
+    },
+    {
+      "code": "ta",
+      "hreflang": "ta-IN",
+      "label": "Tamil",
+      "native": "தமிழ்",
+      "path": "/ta/"
+    },
+    {
+      "code": "kn",
+      "hreflang": "kn-IN",
+      "label": "Kannada",
+      "native": "ಕನ್ನಡ",
+      "path": "/kn/"
+    },
+    {
+      "code": "hi",
+      "hreflang": "hi-IN",
+      "label": "Hindi",
+      "native": "हिन्दी",
+      "path": "/hi/"
+    }
+  ],
+  "team_cities": [
+    "/kerala/thiruvananthapuram/",
+    "/kerala/kochi/",
+    "/kerala/kozhikode/",
+    "/tamil-nadu/chennai/",
+    "/tamil-nadu/coimbatore/",
+    "/tamil-nadu/madurai/",
+    "/karnataka/bengaluru/",
+    "/karnataka/mysuru/",
+    "/karnataka/mangaluru/"
+  ],
+  "projects": [],
+  "reviews": [],
+  "published": "2026-12-19",
+  "modified": "2026-12-19",
+  "turnstile_sitekey": "0x4AAAAAAG5usljcg7CB5E0H",
+  "mail_provider": "Cloudflare"
+}

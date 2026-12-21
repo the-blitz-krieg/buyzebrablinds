@@ -1,0 +1,14 @@
+{
+  "_note": "PIN code prefixes our own teams cover for home consultations and fitting. PLACEHOLDER: the owner confirms the exact PIN codes each team covers; a 3-digit prefix covers a whole postal region, which is wider than most city teams travel.",
+  "prefixes": {
+    "682": "Kochi",
+    "695": "Thiruvananthapuram",
+    "673": "Kozhikode",
+    "600": "Chennai",
+    "641": "Coimbatore",
+    "625": "Madurai",
+    "560": "Bengaluru",
+    "570": "Mysuru",
+    "575": "Mangaluru"
+  }
+}

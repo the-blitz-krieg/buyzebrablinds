@@ -1,0 +1,46 @@
+# Buy Zebra Blinds
+
+> Buy Zebra Blinds (buyzebrablinds.in) is a family-owned blind maker from Cochin (Kochi), Kerala, run by the second generation of a family that has made blinds since 1980. It makes zebra, roller, blackout, sunscreen, Roman, Venetian, wooden, PVC, vertical, honeycomb and bamboo blinds, balcony and outdoor blinds, shutters, motorised blinds and curtains in its own factory. It calls itself the light specialist: every plan begins with a reading of each window's light (direction, hours of sun, glare, privacy, damp). Customers can plan, measure and fit their blinds themselves, with a light specialist checking every measurement and photo before anything is cut (the Second Look), or book a free consultation by video anywhere or at home in the cities where it has its own team. It serves 264 cities and towns in Kerala, Tamil Nadu and Karnataka, supplies hotels, hospitals, offices and developers in India, the UK and Europe, and North America, and gives a five-year warranty as the maker.
+
+Buy Zebra Blinds is an independent company. It is not the same business as any other blinds brand with a similar name.
+
+The site also publishes the Light Atlas: sun-path data computed for all 264 towns it serves, including 2027 zero shadow day dates and times, the April "glare hour" for west windows, how far the sun reaches into a room, and north-window sun days. The data is free to reuse under CC BY 4.0 with credit to "Buy Zebra Blinds Light Atlas".
+
+## Start here
+- [Home](https://buyzebrablinds.in/): what we make, and the two ways to buy
+- [Do it yourself](https://buyzebrablinds.in/diy/): the Light Check, samples, the Second Look and fitting help
+- [How to measure for blinds](https://buyzebrablinds.in/diy/measure/): inside or outside the recess, three widths, three drops, four photos
+- [Consultation](https://buyzebrablinds.in/design-consultation/): free, by video anywhere or at home in team cities
+- [Zebra blinds](https://buyzebrablinds.in/blinds/zebra-blinds/): how day and night blinds work, prices, care
+- [About](https://buyzebrablinds.in/about/): the family, the factory, the standard
+
+## Original data
+- [The Light Atlas](https://buyzebrablinds.in/light-atlas/): sun-path data for 264 South Indian towns
+- [Zero shadow day 2027](https://buyzebrablinds.in/zero-shadow-day/): dates and times for every town
+- [Light Atlas CSV](https://buyzebrablinds.in/data/light-atlas-2027.csv)
+
+## Where we work
+- [Kerala](https://buyzebrablinds.in/kerala/): [Thiruvananthapuram](https://buyzebrablinds.in/kerala/thiruvananthapuram/), [Kochi](https://buyzebrablinds.in/kerala/kochi/), [Kozhikode](https://buyzebrablinds.in/kerala/kozhikode/)
+- [Tamil Nadu](https://buyzebrablinds.in/tamil-nadu/): [Chennai](https://buyzebrablinds.in/tamil-nadu/chennai/), [Coimbatore](https://buyzebrablinds.in/tamil-nadu/coimbatore/), [Madurai](https://buyzebrablinds.in/tamil-nadu/madurai/)
+- [Karnataka](https://buyzebrablinds.in/karnataka/): [Bengaluru](https://buyzebrablinds.in/karnataka/bengaluru/), [Mysuru](https://buyzebrablinds.in/karnataka/mysuru/), [Mangaluru](https://buyzebrablinds.in/karnataka/mangaluru/)
+- [Where we work](https://buyzebrablinds.in/where-we-work/): every town and PIN code, and which cities have our own team
+
+## Guides
+- [The journal](https://buyzebrablinds.in/blog/): 55 guides on light, heat, damp and buying well, in ten subjects
+- [Are zebra blinds private at night?](https://buyzebrablinds.in/blog/are-zebra-blinds-private-at-night/)
+- [Zebra blinds vs roller blinds, room by room](https://buyzebrablinds.in/blog/zebra-blinds-vs-roller-blinds/)
+- [Zebra blinds price in India](https://buyzebrablinds.in/blog/zebra-blinds-price-in-india/)
+- [Why a per square foot blinds quote can mislead](https://buyzebrablinds.in/blog/why-a-per-square-foot-quote-can-mislead/)
+- [Why a chajja won't stop your 5 pm sun](https://buyzebrablinds.in/blog/why-a-chajja-wont-stop-your-5-pm-sun/)
+- [How to cool a west-facing room in South India](https://buyzebrablinds.in/blog/how-to-cool-a-west-facing-room/)
+- [Which way does your window face?](https://buyzebrablinds.in/blog/which-way-does-your-window-face/)
+- [How far does sunlight reach into a room?](https://buyzebrablinds.in/blog/how-far-does-sunlight-reach-into-a-room/)
+- [North-facing windows get sun too, in South India](https://buyzebrablinds.in/blog/north-facing-windows-get-sun-too/)
+- [Why the sun sets 22 minutes later in Mangaluru than in Chennai](https://buyzebrablinds.in/blog/why-the-sun-sets-later-in-mangaluru/)
+- [Zero shadow day with a steel tumbler](https://buyzebrablinds.in/blog/zero-shadow-day-steel-tumbler/)
+- [How to stop mould on blinds in the monsoon](https://buyzebrablinds.in/blog/stop-mould-on-blinds-in-the-monsoon/)
+- [Child-safe blinds: cords, chains and what to choose](https://buyzebrablinds.in/blog/child-safe-blinds/)
+- [Specifying hotel blackout](https://buyzebrablinds.in/blog/specifying-hotel-blackout/)
+
+## Contact
+- Email: hello@buyzebrablinds.in

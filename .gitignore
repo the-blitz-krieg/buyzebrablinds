@@ -1,0 +1,11 @@
+node_modules/
+preview/
+artifact-v1/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+.dev.vars
+.wrangler/
+*.log

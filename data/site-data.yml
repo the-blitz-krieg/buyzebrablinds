@@ -1,0 +1,151 @@
+# Buy Zebra Blinds: site-wide settings
+# Every page reads these. Change a value once and every page updates.
+# Empty optional values remove the sentences that depend on them (<!--OPT key-->...<!--/OPT-->) cleanly.
+# The build fails if a REQUIRED value is empty or an unresolved {{...}} remains outside an optional block.
+# Updated 27 November 2026: separate company from Buy Roller Blinds, DIY first, curtains, launch in one go.
+
+brand:
+  name: "Buy Zebra Blinds"
+  line: "Master the light. Set the mood."      # APPROVED fallback. Recommended: "Keep the light." (Brand Book, Taglines). Owner to choose.
+  short_line: "Light, set right."             # proposed, for tight spaces
+  diy_line: "Do it yourself. Never on your own."
+  descriptor: "Window blinds, curtains and smart blinds, from a Cochin blind-making family since 1980."
+  founded: null                                # REQUIRED: the Buy Zebra Blinds company's own founding year (schema foundingDate). NOT 1980 unless this company was founded then.
+  heritage_year: 1980                          # the family's heritage; used in text only, never as foundingDate
+  founded_in: "Kochi (Cochin), Kerala"
+  description_50: "Buy Zebra Blinds is a family-owned blind maker from Cochin, run by the second generation of a family that has made blinds since 1980. It makes zebra, roller, blackout, sunscreen, Roman, Venetian, wooden, PVC, honeycomb and motorised blinds, shutters and curtains, reads the light at each window before suggesting a blind, and lets customers plan and fit themselves with a specialist checking every measurement."
+
+trust_bar: "Family blind makers since 1980 · Every window checked before we cut · Five-year warranty"   # rendered by {{> trust-bar}}
+
+site:
+  url: "https://buyzebrablinds.in"
+  email: "hello@buyzebrablinds.in"
+  phone: ""              # REQUIRED before launch; Buy Zebra Blinds' own number, never shared with Buy Roller Blinds
+  whatsapp: ""           # REQUIRED before launch; its own WhatsApp Business number
+  whatsapp_link: ""      # e.g. https://wa.me/91XXXXXXXXXX ; the build adds ?text=<page, town and route>
+  hours: ""              # e.g. "9 am to 8 pm, Monday to Saturday"
+  gtm_id: ""             # GTM-XXXXXXX, in Buy Zebra Blinds' own Google account
+  legal_entity: ""       # REQUIRED for /privacy/ and /terms/ and Organization legalName
+  registered_address: "" # REQUIRED for /privacy/ and /terms/
+  gstin: ""
+  grievance_officer: ""  # REQUIRED (DPDP and consumer e-commerce rules)
+  grievance_email: "hello@buyzebrablinds.in"
+  factory_location: ""   # e.g. "Kochi, Kerala"; LocalBusiness schema only when a full address exists
+  factory_address: ""
+  factory_owned: null    # REQUIRED: true if Buy Zebra Blinds owns or co-owns the factory. If false, "our own factory" becomes "our family's factory in Cochin" site-wide.
+  showrooms: []          # real, staffed addresses only: {name, address, pin, hours, phone, maps_url}
+  factory_visits: null   # true if trade and project clients can visit the factory by appointment
+
+team:
+  label: "our consultant"
+  fitting_label: "our fitting team"
+  # Cities with our own team for home consultations and fitting. ASSUMED from "teams in major cities"; CONFIRM.
+  # Each key switches that city page's <!--OPT team.<key>--> block. PIN coverage lives in data/team-pins.json.
+  cities:
+    kochi: true
+    thiruvananthapuram: true
+    kozhikode: true
+    chennai: true
+    coimbatore: true
+    madurai: true
+    bengaluru: true
+    mysuru: true
+    mangaluru: true
+  any: true                         # true if at least one city above is true; shows "ask our own fitters" lines
+  city_list: "Kochi, Thiruvananthapuram, Kozhikode, Chennai, Coimbatore, Madurai, Bengaluru, Mysuru and Mangaluru"
+
+consult:
+  duration_note: "about 45 minutes to an hour for a typical 2 or 3 BHK flat"   # CONFIRM (used on /design-consultation/)
+  home_fee: ""                      # "" means free; CONFIRM
+  video_fee: ""                     # "" means free
+fitting:
+  fee: ""                           # fitting by our team in team cities: "" until decided; shown as its own line on quotes
+
+diy:
+  second_look_reply: ""             # e.g. "within one working day"; CONFIRM before it's shown
+  samples_max: 8
+  samples_price: ""                 # "" means free; CONFIRM
+  fitting_call: true                # video help while fitting
+  samples_free: true                # CONFIRM; set false and fill samples_price to charge
+
+promise:
+  second_look: false                # Second Look Promise: remake free if a specialist-approved blind doesn't fit. Needs owner approval.
+
+light_plan:
+  enabled: false                    # set true to show the Light Plan (both routes)
+light_check:
+  enabled: false                    # true once the in-browser tool is built; until then {{> light-check}} renders the WhatsApp fallback
+
+lead_time:
+  standard: ""                      # e.g. "two to three weeks"
+
+payments:
+  gateway: ""                       # Razorpay, Cashfree or PayU, in the company's own name; hosted payment links only
+  international: null               # true if payment links accept international cards (/from-abroad/)
+
+price:
+  from: ""
+  zebra: ""                         # e.g. "₹X for a typical bedroom window"
+  roller: ""
+  blackout: ""
+  sunscreen: ""
+  motor: ""
+  curtains_from: ""
+
+warranty:
+  years: 5
+  terms_url: "/warranty/"
+  diy_covered: null                 # CONFIRM: fabric and mechanism covered however fitted; damage while fitting excluded (as /diy/ proposes)
+  fabric: ""
+  mechanism: ""
+  motor: ""
+  battery: ""
+  fitting: ""
+
+smart:
+  motor_brands: []                  # CONFIRM: list for C4
+  platforms: ["Amazon Alexa", "Google Home"]
+  apple_home: null
+  matter: null
+
+curtains:
+  styles: ["sheer", "blackout", "ripple-fold", "pleated", "eyelet", "motorised"]   # CONFIRM what we make
+  tracks: []                        # CONFIRM
+  motors: []                        # CONFIRM
+
+specs_to_confirm:                   # used in copy; confirm or the lines are softened
+  coastal_aluminium_fittings: null  # Kochi, Thiruvananthapuram, Kozhikode, Chennai, Mangaluru pages
+  weighted_bottom_rails: null       # Coimbatore page
+  side_guides_and_channels: null    # Coimbatore, Kochi, Chennai, Madurai, Bengaluru pages
+  no_drill_upvc_fittings: null      # Zebra page; blog post 50
+  fixings_packed_per_wall_type: null  # /diy/ and /diy/measure/
+  parcel_tracking: null             # /diy/ FAQ on delivery
+  fire_certified_fabrics: null      # /commercial/, /commercial/hotels/, /export/
+  antimicrobial_fabrics: null       # /commercial/hospitals/
+  child_safety_standards: null      # /export/: EN 13120 and ANSI/WCMA A100.1 compliance
+  team_languages: null              # /contact/: team members speak Malayalam, Tamil and Kannada
+  warranty_reply_same_day: null     # /warranty/: claims reviewed the same working day
+
+reviews:
+  rating: ""                        # Google rating, shown only with its source and link; never rounded up
+  url: ""
+  items: []                         # real reviews with permission only
+
+logos: []                           # client logos with written permission; the wall shows at 6 or more
+
+authors: []                         # real people only: {slug, name, role, years, photo, beat}; nobody who writes for Buy Roller Blinds
+
+# Added 1 December 2026 for the Batch 2 pages
+legal:
+  effective_date: ""                # REQUIRED for /privacy/ and /terms/
+  mail_provider: ""                 # e.g. "Resend" or "Postmark"; named in /privacy/
+  enquiry_retention: "12 months"    # CONFIRM: how long enquiries that don't become orders are kept
+  jurisdiction: ""                  # e.g. "Kochi"; courts named in /terms/
+quote:
+  validity: ""                      # e.g. "30 days"
+shipping:
+  note: ""                          # e.g. "Delivery is free within our team cities." Leave empty until decided.
+trade:
+  terms: ""                         # e.g. "Trade accounts receive a fixed discount on every order." CONFIRM
+projects:
+  items: []                         # real projects with permission only; /projects/ stays hidden until there are some
