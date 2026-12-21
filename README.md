@@ -56,10 +56,14 @@ rebuild and push. It appears in the Journal, its category hub, the sitemap, `llm
 | Bots | "Block AI bots" off and "Managed robots.txt" off, so our own `robots.txt` is the only one served |
 | WAF | Custom rule refusing archive crawlers (Internet Archive, Wayback, Heritrix, Archive-It and similar) by user agent |
 | Rate limiting | `/api/` limited per visitor IP |
-| Email | Email Routing for hello@ and privacy@, and Email Sending from website@ for the forms |
+| Email inbox | hello@buyzebrablinds.in at Mailbux (MX `my.mailbux.com`, SPF `include:msg25.com`) |
+| Form email | Cloudflare Email Sending from website@buyzebrablinds.in, through the `bzb-mailer` Worker, to hello@ only |
 | Turnstile | Widget "Buy Zebra Blinds forms" (managed, invisible to most people) |
 
 Once the site has run cleanly for a few weeks, the domain can be submitted at hstspreload.org.
+
+This repository uses SHA-256 object IDs (GitHub's public preview from December 2026), so commit IDs are 64
+characters long. Cloudflare Pages builds from it normally. Use Git 2.41 or newer to clone it.
 
 
 ## Security
